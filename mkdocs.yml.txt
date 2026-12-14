@@ -1,8 +1,0 @@
-site_name: 陈思妍开源实验文档
-theme:
-  name: material
-nav:
-  - 首页: index.md
-  - 关于: about.md
-  - 使用指南: guide.md
-  - API参考: api.md
